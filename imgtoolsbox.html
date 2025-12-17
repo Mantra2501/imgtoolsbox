@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>img Tools Box – JPG PNG WEBP Online</title>
+
+<meta name="description" content="Free online image converter tool. Convert images to JPG, PNG, WEBP with exact resize presets for Instagram, Facebook, YouTube and Twitter. No upload required.">
+
+<!-- Adsense Script -->
+<script async
+  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-YOUR-AD-CLIENT-ID"
+  crossorigin="anonymous"></script>
+
+<style>
+/* ===== PAGE LAYOUT (Adsense Safe) ===== */
+body{
+  margin:0;
+  font-family:system-ui,Arial;
+  background:#0b1220;
+  color:#e6eef6;
+}
+header{
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+}
+header h1{
+  margin:0;
+  font-size:26px;
+}
+header p{
+  margin:6px 0 0;
+  color:#9aa4b2;
+  font-size:14px;
+}
+
+/* Ad slots */
+.ad-slot{
+  max-width:1100px;
+  margin:12px auto;
+  padding:10px;
+  text-align:center;
+  background:#0f1724;
+  border-radius:10px;
+}
+
+/* Tool wrapper */
+main{
+  max-width:1100px;
+  margin:auto;
+  padding:10px 20px;
+}
+
+/* Footer */
+footer{
+  max-width:1100px;
+  margin:30px auto 10px;
+  padding:12px;
+  text-align:center;
+  color:#9aa4b2;
+  font-size:13px;
+}
+footer a{
+  color:#6b7cff;
+  text-decoration:none;
+  margin:0 8px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <h1>img Tools Box Online</h1>
+  <p>Convert JPG, PNG, WEBP • Instagram, Facebook, YouTube & X presets • No upload required</p>
+</header>
+
+<!-- TOP AD -->
+<div class="ad-slot">
+  <ins class="adsbygoogle"
+    style="display:block"
+    data-ad-client="ca-pub-YOUR-AD-CLIENT-ID"
+    data-ad-slot="1234567890"
+    data-ad-format="auto"
+    data-full-width-responsive="true"></ins>
+  <script>
+    (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+</div>
+
+<!-- TOOL AREA (PURE ZONE) -->
+<main>
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Image Converter – JPG / PNG / WEBP</title>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+<style>
+:root{
+  --accent:#5561ff;
+  --bg:#0b1220;
+  --card:#0f1724;
+  --text:#e6eef6;
+  --muted:#9aa4b2;
+}
+body{
+  margin:0;font-family:system-ui,Arial;
+  background:var(--bg);color:var(--text);padding:20px
+}
+.container{max-width:1100px;margin:auto}
+.box{background:var(--card);padding:16px;border-radius:12px}
+h2{margin:0}
+small{color:var(--muted)}
+.upload{
+  border:2px dashed #2b3448;
+  padding:20px;border-radius:10px;
+  text-align:center;margin-bottom:14px
+}
+.upload.drag{border-color:var(--accent)}
+a{color:#6b7cff;cursor:pointer;text-decoration:none}
+.controls{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:12px;margin-top:12px
+}
+label{font-size:12px;color:var(--muted)}
+input,select,button{
+  width:100%;padding:9px;
+  border-radius:8px;border:none;
+  background:#0a1420;color:#fff
+}
+button{
+  background:var(--accent);
+  font-weight:700;
+  cursor:pointer;
+  transition:.2s
+}
+button.loading{
+  background:#2b3448;
+  cursor:not-allowed;
+}
+button.secondary{
+  background:#0a1420;
+  border:1px solid #2b3448
+}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.preset{
+  background:#071224;
+  padding:6px 10px;
+  border-radius:8px;
+  font-size:12px;
+  cursor:pointer;
+  border:1px solid transparent
+}
+.preset.active{
+  background:linear-gradient(135deg,#5561ff,#7c83ff);
+  color:#fff;
+}
+.list{
+  margin-top:15px;
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  gap:12px
+}
+.card{
+  background:#071224;
+  padding:10px;
+  border-radius:8px
+}
+.card img{width:100%;border-radius:6px}
+.card small{display:block;color:var(--muted);font-size:12px;margin-top:6px}
+.card .actions{margin-top:8px}
+#zipBtn{display:none;margin-top:10px}
+.footer{text-align:center;font-size:12px;color:var(--muted);margin-top:14px}
+.toggle{display:flex;gap:6px;align-items:center;font-size:13px;margin-top:6px}
+</style>
+</head>
+
+<body>
+<div class="container">
+<h2>Image Converter – JPG / PNG / WEBP</h2>
+<small>Instagram • Facebook • YouTube • X (Twitter) – Exact & Safe Resize</small>
+
+<div class="box">
+
+<!-- Upload -->
+<div id="upload" class="upload">
+  <b>Drag & Drop images</b> or
+  <a id="selectBtn">Select Files</a>
+  <input type="file" id="fileInput" multiple accept="image/*" hidden>
+</div>
+
+<!-- Controls -->
+<div class="controls">
+
+<div>
+  <label>Convert Format</label>
+  <select id="format">
+    <option value="image/webp">WEBP</option>
+    <option value="image/jpeg">JPG</option>
+    <option value="image/png">PNG</option>
+  </select>
+</div>
+
+<div>
+  <label>Quality</label>
+  <input type="range" id="quality" min="0.2" max="1" step="0.05" value="0.8">
+</div>
+
+<div>
+  <label>Social Media Presets</label>
+  <input id="resizeW" placeholder="Preset width" readonly>
+
+  <div class="presets">
+
+    <!-- Instagram -->
+    <div class="preset" data-w="1080" data-h="1080">Instagram Post 1080×1080</div>
+    <div class="preset" data-w="1080" data-h="1350">Instagram Portrait 1080×1350</div>
+    <div class="preset" data-w="1080" data-h="1920">Instagram Story / Reel 1080×1920</div>
+    <div class="preset" data-w="1080" data-h="360">Instagram Banner 1080×360</div>
+
+    <!-- Facebook -->
+    <div class="preset" data-w="1200" data-h="630">Facebook Post 1200×630</div>
+    <div class="preset" data-w="820" data-h="312">Facebook Cover 820×312</div>
+
+    <!-- YouTube -->
+    <div class="preset" data-w="1280" data-h="720">YouTube Thumbnail 1280×720</div>
+    <div class="preset" data-w="2560" data-h="1440">YouTube Channel Banner 2560×1440</div>
+
+    <!-- X -->
+    <div class="preset" data-w="1200" data-h="675">X (Twitter) Post 1200×675</div>
+    <div class="preset" data-w="1500" data-h="500">X (Twitter) Header 1500×500</div>
+
+  </div>
+
+  <div class="toggle">
+    <input type="checkbox" id="exactSize" checked>
+    <span>Exact preset size (crop if needed)</span>
+  </div>
+</div>
+
+<div>
+  <label>Action</label>
+  <button id="processBtn">Convert Images</button>
+</div>
+
+</div>
+
+<div style="display:flex;gap:8px;margin-top:10px">
+  <button id="zipBtn">⬇ Download ZIP</button>
+  <button class="secondary" id="resetBtn">🔄 Reset</button>
+</div>
+
+<div id="list" class="list"></div>
+
+</div>
+
+<div class="footer">
+Full form presets • Active highlight • Loading state • Professional UX
+</div>
+</div>
+
+<script>
+const upload=document.getElementById("upload");
+const selectBtn=document.getElementById("selectBtn");
+const fileInput=document.getElementById("fileInput");
+const processBtn=document.getElementById("processBtn");
+const zipBtn=document.getElementById("zipBtn");
+const resetBtn=document.getElementById("resetBtn");
+const list=document.getElementById("list");
+
+const format=document.getElementById("format");
+const quality=document.getElementById("quality");
+const resizeW=document.getElementById("resizeW");
+const exactSize=document.getElementById("exactSize");
+
+let files=[],outputs=[],targetW=null,targetH=null;
+let selectedPresetName="";
+
+/* Upload */
+selectBtn.onclick=()=>{fileInput.value="";fileInput.click();}
+fileInput.onchange=e=>loadFiles(e.target.files);
+
+upload.addEventListener("dragover",e=>{e.preventDefault();upload.classList.add("drag")});
+upload.addEventListener("dragleave",()=>upload.classList.remove("drag"));
+upload.addEventListener("drop",e=>{
+  e.preventDefault();upload.classList.remove("drag");
+  loadFiles(e.dataTransfer.files);
+});
+
+/* Presets */
+document.querySelectorAll(".preset").forEach(p=>{
+  p.onclick=()=>{
+    document.querySelectorAll(".preset").forEach(x=>x.classList.remove("active"));
+    p.classList.add("active");
+
+    targetW=parseInt(p.dataset.w);
+    targetH=parseInt(p.dataset.h);
+    resizeW.value=targetW;
+    selectedPresetName=p.textContent.trim();
+  };
+});
+
+/* Load files */
+function loadFiles(fs){
+  files=[...fs].filter(f=>f.type.startsWith("image/"));
+  list.innerHTML="";
+  zipBtn.style.display="none";
+  files.forEach(f=>{
+    const url=URL.createObjectURL(f);
+    list.innerHTML+=`
+      <div class="card">
+        <img src="${url}">
+        <small>${f.name}</small>
+      </div>`;
+  });
+}
+
+/* Convert */
+processBtn.onclick = async ()=>{
+  if(!files.length){
+    alert("Image select karo");
+    return;
+  }
+
+  processBtn.classList.add("loading");
+  processBtn.textContent = "Converting...";
+  processBtn.disabled = true;
+
+  outputs = [];
+  list.innerHTML = "";
+
+  for(const f of files){
+    const img = new Image();
+    img.src = URL.createObjectURL(f);
+    await img.decode();
+
+    const c = document.createElement("canvas");
+    const ctx = c.getContext("2d");
+
+    if(exactSize.checked && targetW && targetH){
+      const scale = Math.max(targetW/img.width, targetH/img.height);
+      const sw = targetW / scale;
+      const sh = targetH / scale;
+      const sx = (img.width - sw) / 2;
+      const sy = (img.height - sh) / 2;
+
+      c.width = targetW;
+      c.height = targetH;
+
+      if(format.value==="image/jpeg"){
+        ctx.fillStyle="#fff";
+        ctx.fillRect(0,0,targetW,targetH);
+      }
+      ctx.drawImage(img, sx, sy, sw, sh, 0, 0, targetW, targetH);
+    } else {
+      let w = img.width, h = img.height;
+      if(targetW && targetW < w){
+        h = Math.round(targetW / w * h);
+        w = targetW;
+      }
+      c.width = w;
+      c.height = h;
+
+      if(format.value==="image/jpeg"){
+        ctx.fillStyle="#fff";
+        ctx.fillRect(0,0,w,h);
+      }
+      ctx.drawImage(img, 0, 0, w, h);
+    }
+
+    const blob = await new Promise(r=>c.toBlob(r, format.value, quality.value));
+    const base = f.name.replace(/\.[^/.]+$/,"");
+    const ext = format.value.split("/")[1].replace("jpeg","jpg");
+    const name = `${base}.${ext}`;
+    outputs.push({name, blob});
+
+    const outURL = URL.createObjectURL(blob);
+    list.innerHTML += `
+      <div class="card">
+        <img src="${outURL}">
+        <small>
+          ${name} (${c.width}×${c.height})<br>
+          <span style="color:#9aa4b2">Preset: ${selectedPresetName}</span>
+        </small>
+        <div class="actions">
+          <a href="${outURL}" download="${name}">⬇ Download</a>
+        </div>
+      </div>`;
+  }
+
+  zipBtn.style.display = "inline-block";
+
+  processBtn.classList.remove("loading");
+  processBtn.textContent = "Convert Images";
+  processBtn.disabled = false;
+};
+
+/* ZIP */
+zipBtn.onclick=async()=>{
+  const zip=new JSZip();
+  outputs.forEach(o=>zip.file(o.name,o.blob));
+  const blob=await zip.generateAsync({type:"blob"});
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download="converted-images.zip";
+  a.click();
+};
+
+/* Reset */
+resetBtn.onclick=()=>{
+  files=[];outputs=[];
+  list.innerHTML="";
+  zipBtn.style.display="none";
+  resizeW.value="";
+  targetW=targetH=null;
+  selectedPresetName="";
+  document.querySelectorAll(".preset").forEach(x=>x.classList.remove("active"));
+  fileInput.value="";
+};
+</script>
+
+</body>
+</html>
+
+
+</main>
+
+<!-- IN-CONTENT AD -->
+<div class="ad-slot">
+  <ins class="adsbygoogle"
+    style="display:block"
+    data-ad-client="ca-pub-YOUR-AD-CLIENT-ID"
+    data-ad-slot="9876543210"
+    data-ad-format="auto"
+    data-full-width-responsive="true"></ins>
+  <script>
+    (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <a href="/privacy-policy.html">Privacy Policy</a> |
+  <a href="/disclaimer.html">Disclaimer</a> |
+  <a href="/contact.html">Contact</a>
+  <div style="margin-top:6px">
+    © 2025 Image Converter Tool
+  </div>
+</footer>
+
+</body>
+</html>
